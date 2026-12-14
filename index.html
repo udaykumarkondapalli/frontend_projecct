@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amazon Navbar</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <style>
+        .banner {
+            height: clamp(200px, 35vw, 480px);
+        }
+
+        .scroll {
+            scrollbar-width: none;
+            scroll-behavior: smooth;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header class="navbar bg-dark text-white">
+        <div class="container-fluid">
+
+            <a class="navbar-brand text-white fw-bold" href="#">
+                Amazon.in
+            </a>
+
+            <div class="d-none d-lg-block">
+                <small>Delivering to Vijayawada</small>
+                <div>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Update Location
+                </div>
+            </div>
+
+            <form class="d-none d-lg-flex flex-grow-1 mx-3">
+                <div class="input-group">
+
+                    <select class="form-select w-auto flex-grow-0">
+                        <option>All</option>
+                        <option>Mobiles</option>
+                        <option>Electronics</option>
+                    </select>
+
+                    <input type="search" class="form-control" placeholder="Search Amazon.in">
+
+                    <button class="btn btn-warning">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+
+                </div>
+            </form>
+
+            <div class="dropdown">
+
+                <a class="text-white text-decoration-none dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                    Sign in
+                </a>
+
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="#">Your Account</a></li>
+                    <li><a class="dropdown-item" href="#">Your Orders</a></li>
+                </ul>
+
+            </div>
+
+            <div class="d-none d-lg-block mx-3">
+                <small>Returns</small>
+                <div>& Orders</div>
+            </div>
+
+            <a class="text-white text-decoration-none ms-3" href="#">
+                <i class="fa-solid fa-cart-shopping fs-4"></i>
+                Cart
+            </a>
+
+            <form class="d-lg-none w-100 mt-2">
+                <div class="input-group">
+
+                    <select class="form-select w-auto flex-grow-0">
+                        <option>All</option>
+                        <option>Mobiles</option>
+                        <option>Electronics</option>
+                    </select>
+
+                    <input type="search" class="form-control" placeholder="Search Amazon.in">
+
+                    <button class="btn btn-warning">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+
+                </div>
+            </form>
+
+            <div class="d-lg-none w-100 mt-2">
+                <i class="fa-solid fa-location-dot"></i>
+                Delivering to Vijayawada
+            </div>
+
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand bg-dark py-0">
+
+        <div class="container-fluid flex-nowrap">
+
+            <div class="dropdown flex-shrink-0">
+
+                <a class="navbar-brand text-white fs-6" href="#" data-bs-toggle="dropdown">
+
+                    <i class="fa-solid fa-bars"></i> All
+
+                </a>
+
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Amazon Pay</a></li>
+                    <li><a class="dropdown-item" href="#">Mobiles</a></li>
+                    <li><a class="dropdown-item" href="#">Electronics</a></li>
+                    <li><a class="dropdown-item" href="#">Fashion</a></li>
+                    <li><a class="dropdown-item" href="#">Books</a></li>
+                </ul>
+
+            </div>
+
+            <ul class="navbar-nav flex-grow-1 overflow-x-auto text-nowrap scroll small">
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Amazon Pay</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Mobiles</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Today's Deals</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Bestsellers</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Customer Service</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Fashion</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Electronics</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Computers</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Books</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Car & Motorbike</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Home & Kitchen</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+    <div class="container-fluid mt-2 position-relative">
+
+        <div class="row g-2 mx-0 flex-nowrap overflow-x-auto scroll">
+
+            <div class="col-6 col-md-4 col-lg-3" id="firstImage">
+
+                <img src="https://images.openai.com/static-rsc-4/fm2Tt4I9HpCFHqgmQA0ALMzYwT9Ut6291C5xDVNgn0Z1DHW8w2q952RLI6t94puZg6amlqWbaq791WRQbH-HmVaoRTbU92sS0MZU1u56XYO2u6ZTyl9vBFfCcwdvYqi_rGAglsIy4j9A8m8ioFaLyh2alAOc4InfQAgJHCyP8hWc1MvhGAJYwVbMRvoOYzv4?purpose=fullsize"
+                    class="banner d-block w-100 rounded-4 object-fit-cover" alt="Offer 1">
+
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+
+                <img src="https://images.openai.com/static-rsc-4/MQlUdbwHLIXUONVt4LgTehPaBqNQNOoph-Vm2XW_YBaLMbu6Vr3VJ_kNI-_Q3AtPiDTA4tHJT9NKb5RQeq3yXdhT045auKPq5OCw6AA5lLxXQYqla0sl--A_R55KrYX-VbXUDmrGOu0G_tHcAiRnR28j7956RTJ2lddM01_vcSk3SU-DohnPED1e13IUXIzn?purpose=fullsize"
+                    class="banner d-block w-100 rounded-4 object-fit-cover" alt="Offer 2">
+
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+
+                <img src="https://images.openai.com/static-rsc-4/bJXtl4GfNszGT8OHtUWwk6OPJt4xMN0iUFQmIpegbJzr72fVERAS_fUXQtsjkGwUJOcZXQBo9pN5SPkag-dGJROf4wmLt92mEAVC1TkXKxott5m430hDBaHOAYjoqGOHb-ifogEZJwFbyATyKhGXVgOubzhOsSi-LNbHf_1YJdxyHhzKh-ooYdOvp3VMWu7b?purpose=fullsize"
+                    class="banner d-block w-100 rounded-4 object-fit-cover" alt="Offer 3">
+
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+
+                <img src="https://images.openai.com/static-rsc-4/nXKdAFjoesAL3Rjs_pqwAk116gerbyAgRpJOTliuGcTOa73tHeETh31f0BeoHri3mIOB6kl7S1wA50kfLvnnvtdQIeREBJ0hdqTcZE-D9IokdjVyO5sj3Jxdmt4WYPgCbp-DN5_bYc8eFLkpTMpGTwtKuuIO-TkHiNPitjwx5fMrsDSHHOLoxW6roPhHd_gY?purpose=fullsize"
+                    class="banner d-block w-100 rounded-4 object-fit-cover" alt="Offer 4">
+
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+
+                <img src="https://images.openai.com/static-rsc-4/fk0lA77SZtCSeTWa8lwvigbGleGmh0hH0480--kMu0t8c1WfCM61SUAdn0wTJACfr7tvGKvZlMjSbohWWNkrk3o8IAddRTsmX5v9S2Wzmd24Dwu5ivYWrspaP2kgfU_DoDUB1enSmPpW3TOqjyDscNtk-m0KsUjJoFzFvSZmrgD-iHThLtALbIf1nNABs8v4?purpose=fullsize"
+                    class="banner d-block w-100 rounded-4 object-fit-cover" alt="Offer 5">
+
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+
+                <img src="https://images.openai.com/static-rsc-4/19TO0TkDCKuJqMROsExHcZqPWGH8enMYqikeVkWNlECQkngVPjZ__yo03CMdWyEdJ3Amg6aVOwjtgghiZf1ua7jSUpM8718f7YdYCUKTHBDhnXqVeKahDlwDq6qBFcqwT92ZG7vAjllIgFhNqQH2P3oD6-2hTAv9ZwXkIGwyhu0JSXBTm08VkeAulJaCgkTV?purpose=fullsize"
+                    class="banner d-block w-100 rounded-4 object-fit-cover" alt="Offer 6">
+
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+
+                <img src="https://images.openai.com/static-rsc-4/nEaJM4URU48mhuDk3FeG_1UAc817fBZ0pgCazCrAVUdpfti-aajOP-uhOaJbiL8eorOqNM9a6medgGvxY223yFZXGHbPGR6JOR-rYDiSGohMTjlUDS681LZlkkbIzwo5gXxWIansSO_PCpNlA92xLR48P0PSNr0Xg9u5zrnxOkg4YzM6KrkKq6annlwnRQCf?purpose=fullsize"
+                    class="banner d-block w-100 rounded-4 object-fit-cover" alt="Offer 7">
+
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3" id="lastImage">
+
+                <img src="https://images.openai.com/static-rsc-4/K1FYo3AcDg_QV1RORI2AKTl7kgOqnLh0uWzUiMxF4s27q4m1Y8-TXRADqy4UaUoSVXU8NxKNJ0YJDBZFJnOB_kA-aQsx7B-rYK7J8vwHHmiyP1smLgFDEvVBMCVlGc8aoDXELOkEi-Uxulms-HcZHgkN7F5SHsRFyVew3FJI2oUrItT6UNuaPH6wHHnoqA4s?purpose=fullsize"
+                    class="banner d-block w-100 rounded-4 object-fit-cover" alt="Offer 8">
+
+            </div>
+
+        </div>
+
+        <a href="#firstImage"
+            class="btn btn-light rounded-circle shadow position-absolute top-50 start-0 translate-middle-y ms-3">
+
+            <i class="fa-solid fa-chevron-left"></i>
+
+        </a>
+
+        <a href="#lastImage"
+            class="btn btn-light rounded-circle shadow position-absolute top-50 end-0 translate-middle-y me-3">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </a>
+
+    </div>
+    <div class="container-fluid mt-3">
+
+        <div class="row g-3">
+
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card border rounded-3 shadow-sm p-2 h-100">
+                    <div class=" d-flex justify-content-between">
+                        <h1 class="fs-5">Up to 70% off | Best deals on mobile accessories
+                        </h1>
+                        <i class="fa-solid fa-greater-than  mt-2 fs-3 mx-2"></i>
+                    </div>
+
+
+                    <div class="row g-2 text-center">
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Shoes</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Watches</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Handbags</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Sunglasses</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card border rounded-3 shadow-sm p-2 h-100">
+                    <div class=" d-flex justify-content-between">
+                        <h1 class="fs-5">Under ₹499 | Best of home products
+                        </h1>
+                        <i class="fa-solid fa-greater-than  mt-2 fs-3 mx-2"></i>
+                    </div>
+
+                    <div class="row g-2 text-center">
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">T-Shirts</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Jeans</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Perfumes</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Jewellery</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card border rounded-3 shadow-sm p-2 h-100">
+                    <div class=" d-flex justify-content-between">
+                        <h1 class="fs-5">Buy office electronics at wholesale prices
+                        </h1>
+                        <i class="fa-solid fa-greater-than  mt-2 fs-3 mx-2"></i>
+                    </div>
+
+                    <div class="row g-2 text-center">
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Lamps</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Chairs</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Sofas</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Home Decor</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card border rounded-3 shadow-sm p-2 h-100">
+                    <div class=" d-flex justify-content-between">
+                        <h1 class="fs-5">Starting ₹99 | Handpicked sports & fitness essentials
+                        </h1>
+                        <i class="fa-solid fa-greater-than  mt-2 fs-3 mx-2"></i>
+                    </div>
+
+                    <div class="row g-2 text-center">
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Headphones</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Mobiles</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Laptops</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Cameras</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <div class="container-fluid mt-3">
+
+        <div class="row g-3">
+
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="card border rounded-3 shadow-sm p-2 h-100">
+                    <div class=" d-flex justify-content-between">
+                        <h1 class="fs-5">Up to 70% off | Best deals on mobile accessories
+                        </h1>
+                        <i class="fa-solid fa-greater-than  mt-2 fs-3 mx-2"></i>
+                    </div>
+
+
+                    <div class="row g-2 text-center">
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Shoes</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Watches</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Handbags</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Sunglasses</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card border rounded-3 shadow-sm p-2 h-100">
+                    <div class=" d-flex justify-content-between">
+                        <h1 class="fs-5">Under ₹499 | Best of home products
+                        </h1>
+                        <i class="fa-solid fa-greater-than  mt-2 fs-3 mx-2"></i>
+                    </div>
+
+                    <div class="row g-2 text-center">
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">T-Shirts</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400"
+                                class="w-100 object-fit-cover rounded " height="160">
+                            <p class="small my-1">Jeans</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Perfumes</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Jewellery</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card border rounded-3 shadow-sm p-2 h-100">
+                    <div class=" d-flex justify-content-between">
+                        <h1 class="fs-5">Buy office electronics at wholesale prices
+                        </h1>
+                        <i class="fa-solid fa-greater-than  mt-2 fs-3 mx-2"></i>
+                    </div>
+
+                    <div class="row g-2 text-center">
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Lamps</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Chairs</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Sofas</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Home Decor</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="card border rounded-3 shadow-sm p-2 h-100">
+                    <div class=" d-flex justify-content-between">
+                        <h1 class="fs-5">Starting ₹99 | Handpicked sports & fitness essentials
+                        </h1>
+                        <i class="fa-solid fa-greater-than  mt-2 fs-3 mx-2"></i>
+                    </div>
+
+                    <div class="row g-2 text-center">
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Headphones</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Mobiles</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Laptops</p>
+                        </div>
+
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400"
+                                class="w-100 object-fit-cover rounded" height="160">
+                            <p class="small my-1">Cameras</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="container-fluid border  mt-3 mb-5 py-5 rounded text-center">
+        <h1 class="text-center py-3 ">See personalized recommendations</h1>
+        <a class="py-2 px-5 bg-warning rounded-pill  " style="text-decoration:none;" href="">sign in</a><br>
+        Newcostumer?<a href="" clas=" ">stayhere</a>
+
+    </div>
+    <div class=" container-fluid text-center  mt-5 py-2  " style="background-color:#38475B">
+        <a href="" style="text-decoration:none;" class="text-white">Back to top</a>
+    </div>
+
+    <!-- First Footer Block -->
+<div class="footer-main py-5 text-white" style="background-color: #242F40;">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-6 col-md-3 mb-4">
+                <h6>Get to Know Us</h6>
+                <p>About Amazon</p>
+                <p>Careers</p>
+                <p>Press Releases</p>
+                <p>Amazon Science</p>
+            </div>
+
+            <div class="col-6 col-md-3 mb-4">
+                <h6>Connect with Us</h6>
+                <p>Facebook</p>
+                <p>Twitter</p>
+                <p>Instagram</p>
+            </div>
+
+            <div class="col-6 col-md-3 mb-4">
+                <h6>Make Money with Us</h6>
+                <p>Sell on Amazon</p>
+                <p>Sell under Amazon Accelerator</p>
+                <p>Protect and Build Your Brand</p>
+                <p>Amazon Global Selling</p>
+                <p>Supply to Amazon</p>
+                <p>Become an Affiliate</p>
+                <p>Fulfilment by Amazon</p>
+                <p>Advertise Your Products</p>
+                <p>Amazon Pay on Merchants</p>
+            </div>
+
+            <div class="col-6 col-md-3 mb-4">
+                <h6>Let Us Help You</h6>
+                <p>Your Account</p>
+                <p>Returns Centre</p>
+                <p>Recalls and Product Safety Alerts</p>
+                <p>100% Purchase Protection</p>
+                <p>Amazon App Download</p>
+                <p>Help</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Second Footer Block -->
+<div class="footer-language py-4  border-top  border-dark" style="background-color: #242F40;">
+    <div class="container">
+        <div class="d-flex justify-content-center align-items-center gap-4 flex-wrap">
+
+            <div class="amazon-logo text-white">
+                amazon
+            </div>
+
+            <button class="btn btn-outline-secondary text-white">
+                <i class="fa-solid fa-globe"></i>
+                English
+                <i class="fa-solid fa-caret-down"></i>
+            </button>
+
+            <button class="btn btn-outline-secondary text-white">
+                🇮🇳 India
+            </button>
+
+        </div>
+    </div>
+</div>
+<!-- Third Footer Block -->
+<div class="footer-bottom py-4  bg-dark">
+    <div class="container text-white " >
+
+        <div class="row">
+
+            <div class="col-6 col-md-3">
+                <h6>AbeBooks</h6>
+                <p>Books, art<br>& collectibles</p>
+
+                <h6>Shopbop</h6>
+                <p>Designer<br>Fashion Brands</p>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <h6>Amazon Web Services</h6>
+                <p>Scalable Cloud<br>Computing Services</p>
+
+                <h6>Amazon Business</h6>
+                <p>Everything For<br>Your Business</p>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <h6>Audible</h6>
+                <p>Download<br>Audio Books</p>
+
+                <h6>Amazon Music</h6>
+                <p>Stream millions of<br>songs</p>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <h6>IMDb</h6>
+                <p>Movies, TV<br>& Celebrities</p>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-4 ">
+            <div class="footer-links">
+                <a href="#" class="text-white"style="text-decoration:none;">Conditions of Use & Sale</a>
+                <a href="#" class="text-white" style="text-decoration:none;">Privacy Notice</a>
+                <a href="#"  class="text-white"  style="text-decoration:none;">Interest-Based Ads</a>
+            </div>
+
+            <p class="copyright mt-2">
+                © 1996-2026, Amazon.com, Inc. or its affiliates
+            </p>
+        </div>
+
+    </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
